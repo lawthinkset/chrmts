@@ -3160,5 +3160,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Designer_extracting_color_palette_07804911.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1299029319967179",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuBRsJNYHvao06PoNfRWXpojsqblOv2cKGysi8y-PV_KbefqU5y5OzZjkMFpsssoicofbths4rHhvwGnUFT9YTpX3waIvJ3WWSQlL4SArK21SEuvB4M6BW6FjVTk0IW-lrGiBnDPUpaFDvt-JEdV6EkQpoCuihR5xrDWbMf3Wo8MmOGreCa1gNzOltkmuqeSrTlwE0gVfrN8mluJbtCLvRFhF6HKAhwL8Mnteayu9Jjfea_dFli51FagEJKWW2acVpVtRWcgjW6nVRodpvYGiVqRdEDAdtQPsHVcaI34pyTi-ZYM_rl1MagpWpn9xkWUjUIecVYL-YjGnD4QZtsecXV6edlP5pghMRehOIklS7fDuxOr4WyXcRFFg1lgrsThe7-ZklqbejN0sEbaaH7PL53Q3h9i2rR_Lg9ZIMR_Cx452OtvSRwdZ3uFh_NGGLUAAyT8cMXXMDcLOj4haBYwxDi29EGMUs1iNM_l_4elhGsismqnhYVg2K1m7A3JrV0XWAQSHM5tnva8Kfl8c6mxBulJCbgcsM9h8wZ-7dgyeTfABImARgV3NTRjYux1M5y79cKzfEAh0Pk19hOjx9HjIz5PoByhIGYnbJ6UoeEfeC-fh6wCrxrE6vO9l66yE_48b7GYA4Fi2-gUAl_LvFabdWA3t2x7VB0th-KO2ySy_PE8wtV0EIzvic\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"AWkZ50rG9egqRQDkDJbqqGs\"}}",
+        "page_name": "Chromatis"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1299029319967179",
+        "page_name": "Chromatis"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
