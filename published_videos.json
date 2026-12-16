@@ -3578,5 +3578,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Designer_extracting_color_palette_07804911.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1299029319967179",
+        "error": "{\"error\":{\"message\":\"You're temporarily blocked from using this feature because you shared something that isn't allowed on Facebook. Learn More.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuHx3KECZZJDMoxSd-6d-TLWfL1Hq6-EUNyTFh7lj2ZYV4ywG2-PWJOU-nMunOoDlgc2UOuM09FRJhCuuD8x_5i1WIQ5swXCV_RdVCSa19r_Q03aISG7bdBhnEpKoYCbZUNP321Mv9GOhagwYi_1jQ0fwyyeI7TLkDoZD2QvkG0kAxDweAMOqQgH7gBBkahgNiEWbGR5DAlSHmGJ5eP-hdkfpks4Q-q8yhE6sn53-CMDDTPF4qRurlDAn85gkYaQNbfoZJyZJkj20K8HQgeP7fWXyDxYOu9eNYapZWRwS5vVDU4vfX_FyGDpw-Xyhhi3FkO8In1elXTHN7e6Pid_AR3fotUpagacKCIsGS46uhmQLp-2MltSHL8q6RoTHBIJ-g3YUJN02ETf7jMzjIsm8jfD31_044VJq5fVCY3yfcnqWLYYEgeQ3EsAndcG_2K6r2VVsg4mub0OM6eWdAxZBkRpaETnGWUfF9nE2ToBnbfGoU-kA7Vr9i3vKcH2vXaZJRS_ErTQzrxivV0tZSIDFQz2tQ02Odey6U8N5GcNc0KDDquSJPRWawCvYS6HEauQw4XjUNf-2G0ALmDsDDo5zHez-9yzaavdm3yLvmS_UgI1d1f7DyfFw0PxhZPC-P6pKgfCBLyLFb2abxBBhFzL36CoxICuL19_U_UuVn0H58eGHEdV0bvzabV-cgm-RzBzORZGEBaNduP-zgknI50REnAjpejsnn39ZXpkmb1doU9h4lqOopXhgULc6XcsUXeG7DqI8sbYiVXpxh2WYH9LlABPuVe8WoJmZQDvGebYMjKj7bUgN3ZQsfUIxSIp0LDnt22MrvIAvAOPrkzLZnF29Vz26B3G-CMkwdhcwj8YlGT_Xzccow3xQ00t7Kf1-GXEY6iEmdfJOxxbE23zhGWBnqkOr_WBCb2OU2TLEeN2yu05kDcLJJ4gntgGVwgqHOAvFhqr2S93UqYYsipghEwCD439bw\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404132,\"error_user_msg\":\"\",\"fbtrace_id\":\"AZ70gBnScDCP5TdetzF4VJ_\"}}",
+        "page_name": "Chromatis"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1299029319967179",
+        "page_name": "Chromatis"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
